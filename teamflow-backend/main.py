@@ -14,6 +14,8 @@ from routes.projects import router as project_router
 from routes.tasks import router as tasks_router  
 from routes.invitation import router as invitation_router
 
+import utils.transport
+import utils.session
 # =========================================
 # 🧩 Users Router
 # =========================================
